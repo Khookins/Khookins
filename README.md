@@ -1,4 +1,4 @@
-- 👋 Hi, I’m @Khookins.
-- 👀 I’m interested in Datapack Making, Minecraft, Roblox.
-- 🌱 I’m currently learning Javascript, Python, And Learning Web Development.
-- AI is a Mistake
+- 👋 Hi, I’m @Khookins. I'm a neurodivergent furry that loves coding and game development. 
+- 👀 I’m interested in Minecraft Datapack Making, Creating cool random coding projects, and more.
+- 🌱 I’m currently learning C# and C++, and also just generally trying to try new languages.
+- 💡 I believe that AI is a Tool, not the developer, and that in the current state of things that AI is overused for the wrong things.
